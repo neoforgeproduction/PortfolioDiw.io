@@ -1,0 +1,277 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar glass effect */
+.navbar {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.hero-text {
+  max-width: 600px;
+  color: #555;
+  margin-top: 0.75rem;
+}
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 9999px;
+  border: 4px solid #ddd;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin-bottom: 1.5rem;
+  object-fit: cover; /* ซูมครอบภาพ ตรงกลาง */
+  object-position: center center; /* ตรงกลางภาพ */
+  display: block;
+}
+ 
+
+.btn-primary {
+  background-color: #111;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s;
+}
+.btn-primary:hover {
+  background-color: #333;
+}
+.btn-secondary {
+  background-color: #f3f4f6;
+  color: #111;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s;
+}
+.btn-secondary:hover {
+  background-color: #e5e7eb;
+}
+
+.section {
+  padding: 5rem 0;
+}
+.section-title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 1.5rem;
+}
+.section-text {
+  color: #555;
+  line-height: 1.7;
+}
+.card {
+  position: relative;  
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 0;  
+  overflow: hidden;  
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+ 
+
+.card img {
+  width: 100%;
+  height: 100%;      
+  object-fit: cover;  
+  object-position: center center;  
+  display: block;
+}
+
+.card-content {
+  position: absolute;
+  bottom: 0;  
+  left: 0;    
+  width: 100%;  
+  padding: 5px;
+  background: rgba(0, 0, 0, 0.4);  
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #fff;  
+}
+
+.card-text {
+  color: #eee;  
+    font-size: 0.875rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.link-gray {
+  color: #555;
+  transition: color 0.3s;
+}
+.link-gray:hover {
+  color: #111;
+}
+
+.nav-link {
+  color: #444;
+  font-weight: 500;
+  transition: color 0.3s;
+  padding: 0.5rem 1rem;
+}
+ 
+.nav-link:hover {
+      color: #ffffff;
+  border-radius: 6px;
+    background: rgba(205, 205, 205, 0.7); 
+  backdrop-filter: blur(112px);         
+  -webkit-backdrop-filter: blur(12px);   
+}
+.nav-link.active {
+  color: #ffffff;
+  border-radius: 6px;
+  background: rgba(205, 205, 205, 0.7); 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.BoxScriptinglanguage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 120px;   /* ขยายให้พอเหมาะกับไอคอนและข้อความ */
+  height: 140px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.32);
+  border: 3px solid #ddd;
+  background: rgba(255, 255, 255, 0.85);
+
+  padding: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.BoxScriptinglanguage:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.BoxScriptinglanguage i {
+  font-size: 3rem; /* ขยายไอคอนให้เด่นขึ้น */
+  color: #222;
+  margin-bottom: 0.5rem;
+  user-select: none;
+}
+
+.BoxScriptinglanguage img {
+  font-size: 3rem; /* ขยายไอคอนให้เด่นขึ้น */
+  color: #222;
+  margin-bottom: 0.5rem;
+  user-select: none;
+}
+.BoxScriptinglanguage p {
+  font-size: 1rem;
+  color: #222;
+  text-align: center;
+  font-weight: 600;
+  margin: 0;
+  user-select: none;
+}
+
+
+
+.BoxScriptinglanguageContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 0.5rem;
+}
+
+body.loading .loader-container {
+    display: flex;
+    opacity: 1;
+    background-color: rgb(255, 255, 255); /* สีเริ่มต้น */
+    transition: opacity 0.5s ease-in-out, background-color 0.5s ease-in-out; /* ทำให้แอนิเมชันนุ่มนวล */
+}
+
+body.loaded .loader-container {
+    opacity: 0; /* ซ่อนหน้าโหลดแบบค่อย ๆ */
+    pointer-events: none; /* ป้องกันการคลิก */
+    transition: opacity 0.5s ease-in-out; /* การเปลี่ยนผ่านอย่างนุ่มนวล */
+}
+
+.loader-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(67, 67, 67, 0.3); 
+    backdrop-filter: blur(10px); 
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease-in-out; /* เพิ่ม transition */
+}
+
+.loader-wrapper {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.loader-box {
+    width: 40px;
+    height: 40px;
+    background-color: #222;
+    margin: 5px;
+    position: absolute;
+    animation: slideMovement 3s infinite;
+    border-radius: 10px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+@keyframes slideMovement {
+    0%, 40%, 100% {
+        transform: translate(0, 0);
+    }
+    10% {
+        transform: translate(50px, 0); 
+    }
+    20% {
+        transform: translate(50px, 50px); 
+    }
+    30% {
+        transform: translate(0, 50px); 
+    }
+}
+
+.loader-box:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.loader-box:nth-child(2) {
+    animation-delay: 0.5s; 
+}
+
+.loader-box:nth-child(3) {
+    animation-delay: 1s; 
+}
